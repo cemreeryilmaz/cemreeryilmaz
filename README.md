@@ -6,12 +6,12 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/backend.svg" width="100%" alt="Backend development: C#, .NET, ASP.NET Core — Reliable APIs and enterprise services." /></td>
-    <td width="50%"><img src="assets/integration.svg" width="100%" alt="Enterprise integration: REST, SOAP, RabbitMQ — Data exchange and process automation." /></td>
+    <td width="50%"><img src="backend.svg" width="100%" alt="Backend development: C#, .NET, ASP.NET Core — Reliable APIs and enterprise services." /></td>
+    <td width="50%"><img src="integration.svg" width="100%" alt="Enterprise integration: REST, SOAP, RabbitMQ — Data exchange and process automation." /></td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/data.svg" width="100%" alt="Data engineering: Oracle, SQL Server, MongoDB, Dapper — Data access and database performance." /></td>
-    <td width="50%"><img src="assets/architecture.svg" width="100%" alt="Architecture: SOLID, Clean Architecture, CQRS — Maintainable and modular design." /></td>
+    <td width="50%"><img src="data.svg" width="100%" alt="Data engineering: Oracle, SQL Server, MongoDB, Dapper — Data access and database performance." /></td>
+    <td width="50%"><img src="architecture.svg" width="100%" alt="Architecture: SOLID, Clean Architecture, CQRS — Maintainable and modular design." /></td>
   </tr>
 </table>
 
