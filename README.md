@@ -26,15 +26,17 @@
 
 ## Project portfolio
 
+
 | Project | Focus |
 | :--- | :--- |
 | [MyShop](https://github.com/cemreeryilmaz/MyShop) | Microservices, distributed systems & API Gateway |
-| [SalesPulse](https://github.com/cemreeryilmaz/SalesPulse) | High-volume e-commerce management & sales analytics |
-| [CargoTrack](https://github.com/cemreeryilmaz/CargoTrack) | Cargo management project with .NET 8 |
-| [SoccerProject](https://github.com/cemreeryilmaz/SoccerProject) | Italian league API project |
-| [Travelio](https://github.com/cemreeryilmaz/Travelio) | Travel booking, MongoDB & NoSQL data management |
-| [StayFinder](https://github.com/cemreeryilmaz/StayFinder) | Third-party API integration & hotel search engine |
+| [SalesPulse](https://github.com/cemreeryilmaz/SalesPulse) | High-volume data & SQL performance optimization |
+| [CargoTrack](https://github.com/cemreeryilmaz/CargoTrack) | Enterprise logistics & N-Layer architecture |
+| [StayFinder](https://github.com/cemreeryilmaz/StayFinder) | Third-party API integration |
+| [Travelio](https://github.com/cemreeryilmaz/Travelio) | MongoDB & NoSQL data management |
+| [SoccerPulse](https://github.com/cemreeryilmaz/SoccerPulse) | REST API development & sports analytics |
 | [PortfolioHub](https://github.com/cemreeryilmaz/PortfolioHub) | Dynamic CMS & modular web development |
+
 
 [View all repositories](https://github.com/cemreeryilmaz?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/cemreeryilmaz/)
 
