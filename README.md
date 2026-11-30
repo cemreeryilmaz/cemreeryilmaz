@@ -28,6 +28,7 @@
 
 | Project | Focus |
 | :--- | :--- |
+| [MyShop](https://github.com/cemreeryilmaz/MyShop) | Microservices, distributed systems & API Gateway |
 | [SalesPulse](https://github.com/cemreeryilmaz/SalesPulse) | High-volume e-commerce management & sales analytics |
 | [CargoTrack](https://github.com/cemreeryilmaz/CargoTrack) | Cargo management project with .NET 8 |
 | [SoccerProject](https://github.com/cemreeryilmaz/SoccerProject) | Italian league API project |
