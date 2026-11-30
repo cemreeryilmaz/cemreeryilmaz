@@ -32,6 +32,7 @@
 | [CargoTrack](https://github.com/cemreeryilmaz/CargoTrack) | Cargo management project with .NET 8 |
 | [SoccerProject](https://github.com/cemreeryilmaz/SoccerProject) | Italian league API project |
 | [Travelio](https://github.com/cemreeryilmaz/Travelio) | Travel booking, MongoDB & NoSQL data management |
+| [StayFinder](https://github.com/cemreeryilmaz/StayFinder) | Third-party API integration & hotel search engine |
 
 [View all repositories](https://github.com/cemreeryilmaz?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/cemreeryilmaz/)
 
