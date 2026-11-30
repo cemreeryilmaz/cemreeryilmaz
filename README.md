@@ -1,17 +1,26 @@
+
 <p align="center">
-  <img src="banner.svg" alt="Cemre Eryılmaz — .NET Backend Developer | System Integration · Software Architecture · Application Modernization" width="100%" />
+  <img src="https://raw.githubusercontent.com/cemreeryilmaz/cemreeryilmaz/main/banner.svg" width="100%" alt="Cemre Eryılmaz" />
 </p>
 
 ## Core expertise
 
 <table>
   <tr>
-    <td width="50%"><img src="backend.svg" width="100%" alt="Backend development: C#, .NET, ASP.NET Core — Reliable APIs and enterprise services." /></td>
-    <td width="50%"><img src="integration.svg" width="100%" alt="Enterprise integration: REST, SOAP, RabbitMQ — Data exchange and process automation." /></td>
+    <td width="50%">
+      <img src="https://raw.githubusercontent.com/cemreeryilmaz/cemreeryilmaz/main/backend.svg" width="100%" alt="Backend Development" />
+    </td>
+    <td width="50%">
+      <img src="https://raw.githubusercontent.com/cemreeryilmaz/cemreeryilmaz/main/integration.svg" width="100%" alt="Enterprise Integration" />
+    </td>
   </tr>
   <tr>
-    <td width="50%"><img src="data.svg" width="100%" alt="Data engineering: Oracle, SQL Server, MongoDB, Dapper — Data access and database performance." /></td>
-    <td width="50%"><img src="architecture.svg" width="100%" alt="Architecture: SOLID, Clean Architecture, CQRS — Maintainable and modular design." /></td>
+    <td width="50%">
+      <img src="https://raw.githubusercontent.com/cemreeryilmaz/cemreeryilmaz/main/data.svg" width="100%" alt="Data Engineering" />
+    </td>
+    <td width="50%">
+      <img src="https://raw.githubusercontent.com/cemreeryilmaz/cemreeryilmaz/main/architecture.svg" width="100%" alt="Software Architecture" />
+    </td>
   </tr>
 </table>
 
@@ -28,5 +37,6 @@
 
 ---
 
-*Build for maintainability. Design for real problems.*  
+*Build for maintainability. Design for real problems.*
+
 Istanbul, Türkiye
