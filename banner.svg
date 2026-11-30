@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="245" viewBox="0 0 1000 245" role="img" aria-labelledby="title desc">
+<title id="title">Cemre Eryılmaz — .NET Backend Developer</title><desc id="desc">Enterprise software engineering, system integration, software architecture and application modernization.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151d"/><stop offset="1" stop-color="#292217"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="243" rx="14" fill="url(#bg)" stroke="#796138" stroke-width="2"/>
+<path d="M15 2 H7 Q2 2 2 15 V230 Q2 243 15 243 H17 V2 Z" fill="#d6b271"/>
+<g stroke="#d6b271" opacity=".13"><path d="M815 0 L685 245"/><path d="M847 0 L717 245"/><path d="M879 0 L749 245"/><path d="M911 0 L781 245"/><path d="M943 0 L813 245"/><path d="M975 0 L845 245"/><path d="M1007 0 L877 245"/><path d="M1039 0 L909 245"/><path d="M1071 0 L941 245"/><path d="M1103 0 L973 245"/><path d="M1135 0 L1005 245"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="45" y="53" font-size="15" letter-spacing="3" fill="#d6b271" font-weight="bold">ENTERPRISE SOFTWARE ENGINEERING</text>
+<text x="43" y="110" font-size="46" font-weight="bold" fill="#f1f3f5">Cemre Eryılmaz</text>
+<text x="45" y="151" font-size="26" fill="#d6b271">.NET Backend Developer</text>
+<path d="M45 170 H680" stroke="#75613e"/><text x="45" y="199" font-size="17" fill="#c7c9cb">System Integration · Software Architecture · Application Modernization</text>
+<text x="920" y="123" text-anchor="middle" font-family="monospace" font-size="54" fill="#d6b271" opacity=".55">&lt;/&gt;</text></g></svg>
