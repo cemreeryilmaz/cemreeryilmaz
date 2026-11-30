@@ -31,7 +31,7 @@
 | [SalesPulse](https://github.com/cemreeryilmaz/SalesPulse) | High-volume e-commerce management & sales analytics |
 | [CargoTrack](https://github.com/cemreeryilmaz/CargoTrack) | Cargo management project with .NET 8 |
 | [SoccerProject](https://github.com/cemreeryilmaz/SoccerProject) | Italian league API project |
-| [MongoDbProject](https://github.com/cemreeryilmaz/MongoDbProject) | MongoDB-based travel project |
+| [Travelio](https://github.com/cemreeryilmaz/Travelio) | Travel booking, MongoDB & NoSQL data management |
 
 [View all repositories](https://github.com/cemreeryilmaz?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/cemreeryilmaz/)
 
