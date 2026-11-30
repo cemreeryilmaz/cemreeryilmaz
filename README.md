@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Cemre Eryılmaz — .NET Backend Developer | System Integration · Software Architecture · Application Modernization" width="100%" />
+  <img src="banner.svg" alt="Cemre Eryılmaz — .NET Backend Developer | System Integration · Software Architecture · Application Modernization" width="100%" />
 </p>
 
 ## Core expertise
